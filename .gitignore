@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+*.log
+.vite
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Editor / tooling
+.claude/
+
+# Design handoff bundles (no forman parte de la app)
+*-handoff.zip
+herramienta-an-lisis-gr-fico-interactivo/
